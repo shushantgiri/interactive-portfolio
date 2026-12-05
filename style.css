@@ -1,0 +1,431 @@
+/* colors: saved in variables so I can use the same color everywhere with var() */
+:root {
+  --main: #2563eb;
+  --bg: #ffffff;
+  --gray: #f5f7fb;
+  --text: #1f2937;
+  --light: #6b7280;
+  --border: #e5e7eb;
+}
+
+/* remove default spacing from the browser */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* slide to the section instead of jumping */
+  scroll-padding-top: 70px; /* so the sticky navbar does not cover the section title */
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a {
+  color: var(--main);
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* navbar */
+.navbar {
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.menu a {
+  color: var(--text);
+  margin-left: 24px;
+  font-size: 15px;
+}
+
+.menu a:hover {
+  color: var(--main);
+}
+
+.nav-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 6px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#menu-btn {
+  display: none;
+}
+
+/* home */
+.home {
+  padding: 90px 0;
+}
+
+.home-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.small-text {
+  color: var(--main);
+  font-weight: 500;
+}
+
+.home h1 {
+  font-size: 52px;
+  line-height: 1.2;
+}
+
+.home h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--light);
+  margin-bottom: 16px;
+}
+
+.home-text {
+  max-width: 480px;
+  margin-bottom: 28px;
+}
+
+.photo {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: var(--main);
+  color: #fff;
+  font-size: 80px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  background: var(--main);
+  color: #fff;
+  border: 2px solid var(--main);
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-outline {
+  background: none;
+  color: var(--main);
+}
+
+/* sections */
+.section {
+  padding: 70px 0;
+}
+
+.gray {
+  background: var(--gray);
+}
+
+.title {
+  font-size: 30px;
+  margin-bottom: 30px;
+  padding-left: 14px;
+  border-left: 5px solid var(--main);
+  line-height: 1.2;
+}
+
+.section p {
+  margin-bottom: 12px;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* about table */
+.details {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.details th,
+.details td {
+  text-align: left;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+}
+
+.details th {
+  background: var(--gray);
+  font-weight: 600;
+  width: 32%;
+}
+
+.details td {
+  word-break: break-word;
+}
+
+/* skills */
+.skill {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+
+.skill p {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.bar {
+  height: 8px;
+  background: var(--border);
+  border-radius: 8px;
+}
+
+.fill {
+  height: 8px;
+  background: var(--main);
+  border-radius: 8px;
+}
+
+/* projects */
+.filters {
+  margin-bottom: 24px;
+}
+
+.filter {
+  padding: 6px 18px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 6px;
+  font-family: inherit;
+  cursor: pointer;
+  margin: 0 6px 6px 0;
+}
+
+.filter.active {
+  background: var(--main);
+  border-color: var(--main);
+  color: #fff;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 22px;
+  transition: 0.2s;
+}
+
+.card:hover {
+  border-color: var(--main);
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--main);
+  background: var(--gray);
+  padding: 3px 10px;
+  border-radius: 4px;
+}
+
+.card h3 {
+  margin: 10px 0 4px;
+}
+
+.card p {
+  color: var(--light);
+  font-size: 15px;
+}
+
+.card small {
+  display: block;
+  color: var(--light);
+  margin-bottom: 10px;
+}
+
+.card a {
+  font-weight: 500;
+}
+
+/* education and experience */
+.row {
+  display: flex;
+  gap: 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.row p {
+  color: var(--light);
+  margin: 0;
+}
+
+.year {
+  width: 110px;
+  flex-shrink: 0;
+  color: var(--main);
+  font-weight: 600;
+}
+
+/* contact form */
+form {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  background: var(--bg);
+  color: var(--text);
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--main);
+}
+
+#form-msg {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* footer */
+.footer {
+  text-align: center;
+  padding: 24px;
+  border-top: 1px solid var(--border);
+  color: var(--light);
+  font-size: 14px;
+}
+
+/* mobile: these styles only work when the screen is 768px or smaller */
+@media (max-width: 768px) {
+  #menu-btn {
+    display: inline-block;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 20px;
+  }
+
+  .menu.show {
+    display: block;
+  }
+
+  .menu a {
+    display: block;
+    margin: 0;
+    padding: 8px 0;
+  }
+
+  .home {
+    padding: 50px 0;
+  }
+
+  .home-box {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .home h1 {
+    font-size: 38px;
+  }
+
+  .photo {
+    width: 180px;
+    height: 180px;
+    font-size: 56px;
+  }
+
+  .btn {
+    margin: 4px;
+  }
+
+  .two-column,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
